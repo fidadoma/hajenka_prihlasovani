@@ -31,7 +31,7 @@ export default function ParentDashboard({ user, settings }: ParentDashboardProps
       if (data.status === 'TIMELY') {
         toast.success('Dítě omluveno včas - nárok na náhradu a vratku')
       } else {
-        toast.warning('Pozdní omluva - bez nároku na náhradu')
+        toast('Pozdní omluva - bez nároku na náhradu', { icon: '⚠️',})
       }
     } catch {
       toast.error('Nepodařilo se omluvit dítě')
